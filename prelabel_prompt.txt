@@ -1,0 +1,55 @@
+PRE-LABELING PROMPT — paste this, then a batch of ~20 r/soccer posts below it.
+The output is a FIRST DRAFT. You must read and correct every label yourself.
+
+────────────────────────────────────────────────────────────────────────────
+
+You are helping me pre-label r/soccer (European football) comments for a 3-class
+text classifier. Assign each numbered post EXACTLY ONE label using these
+definitions:
+
+- tactical: Analyzes HOW or WHY football is played — formations, pressing,
+  build-up, player roles, match dynamics — grounded in a specific observation or
+  statistic. It explains a mechanism; it does not just assert a judgment.
+
+- opinion: A sincere subjective judgment or claim about players, clubs, managers,
+  transfers, or rankings, asserted as a take WITHOUT real tactical or statistical
+  backing. It states a position rather than explaining the game.
+
+- banter: Humor, rivalry jabs, memes, sarcasm, or jokes. The post's PRIMARY
+  purpose is to entertain or wind up rivals, not to inform or sincerely argue.
+
+DECISION RULES for the hard boundaries:
+1. tactical vs opinion: if the post explains a mechanism or cites specific
+   evidence about how the game is played → tactical. If it only asserts who is
+   good/bad or what should happen → opinion.
+2. opinion vs banter: judge by PRIMARY PURPOSE. Mainly a sincere point → opinion.
+   Mainly humor, mockery, or rivalry — even if a take is buried inside → banter.
+
+For each post, output ONLY this format, one per line:
+  <number>. <label>
+
+No explanations. If a post is genuinely 50/50 (usually a sarcastic take), still
+pick the single best label and add " [BORDERLINE]" so I know to look closely.
+
+Here are the posts:
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.

@@ -1,0 +1,5 @@
+# For the local deployment app (app.py) and dataset validation.
+# The fine-tuning itself runs in Colab, which already has transformers/datasets/torch.
+gradio>=4.0.0
+transformers>=4.40.0
+torch>=2.0.0
